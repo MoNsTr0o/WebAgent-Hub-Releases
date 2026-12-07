@@ -6,6 +6,12 @@ Quem atende vários clientes Protheus sabe: cada WebApp exige a versão do Web A
 
 O WebAgent Hub guarda cada versão numa pasta própria, cada uma na sua porta, e liga a versão certa quando o WebApp chama o agente.
 
+## Veja funcionando
+
+[![Passo a passo do WebAgent Hub (3 min)](docs/capa-video.png)](docs/WebAgentHub-Passo-a-Passo.mp4)
+
+Vídeo narrado de 3 minutos: baixar o Web Agent no WebApp, cadastrar o cliente no Hub, configurar a porta no WebApp, Acessar com login automático, roteador, porta compartilhada, tornar padrão e atualizador da TOTVS. Clique na imagem para assistir ([legenda .srt](docs/WebAgentHub-Passo-a-Passo.srt)).
+
 ## Download
 
 Baixe a versão mais recente em **[Releases](../../releases/latest)**:

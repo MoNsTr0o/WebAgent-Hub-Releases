@@ -1,0 +1,176 @@
+﻿1
+00:00:00,802 --> 00:00:02,250
+Este é o WebAgent Hub.
+
+2
+00:00:02,250 --> 00:00:09,822
+Ele mantém uma versão do Web Agent da TOTVS para cada cliente, cada uma na sua porta, sem desinstalar e reinstalar.
+
+3
+00:00:10,770 --> 00:00:13,245
+Vamos cadastrar um cliente do começo.
+
+4
+00:00:13,245 --> 00:00:17,058
+Primeiro, baixe o Web Agent no WebApp do próprio cliente:
+
+5
+00:00:17,058 --> 00:00:19,600
+na tela inicial, clique na engrenagem.
+
+6
+00:00:20,400 --> 00:00:22,008
+Desça até Agente Local.
+
+7
+00:00:22,008 --> 00:00:25,645
+Ali estão os instaladores para Windows, Linux e Mac.
+
+8
+00:00:25,645 --> 00:00:31,030
+Clique no do seu sistema, por exemplo Windows 64 bits, para fazer o download.
+
+9
+00:00:31,988 --> 00:00:36,162
+No Hub, clique em Nova versão e escolha o instalador que você baixou.
+
+10
+00:00:36,162 --> 00:00:39,428
+O Hub identifica a versão e já sugere uma porta livre.
+
+11
+00:00:40,246 --> 00:00:43,455
+Dê um nome ao ambiente e cole o link do WebApp.
+
+12
+00:00:43,455 --> 00:00:48,986
+Se quiser, guarde também o usuário e a senha, e ligue o Preenchimento automático.
+
+13
+00:00:49,786 --> 00:00:51,494
+Clique em Instalar e guardar.
+
+14
+00:00:51,494 --> 00:00:55,616
+O Hub instala em modo silencioso e guarda a versão numa pasta própria.
+
+15
+00:01:00,224 --> 00:01:04,883
+O novo ambiente já aparece na lista, com a sua porta: 21026.
+
+16
+00:01:04,883 --> 00:01:09,154
+É essa porta que vamos configurar no WebApp do cliente.
+
+17
+00:01:10,095 --> 00:01:13,667
+De volta à engrenagem do WebApp, em Agente Local:
+
+18
+00:01:13,667 --> 00:01:20,155
+marque Habilita, apague a porta que estiver no campo e digite a porta do ambiente, 21026.
+
+19
+00:01:20,969 --> 00:01:22,569
+Feche as configurações.
+
+20
+00:01:22,569 --> 00:01:29,249
+A porta fica salva neste navegador, e a partir de agora este WebApp chama sempre a versão certa.
+
+21
+00:01:30,195 --> 00:01:32,467
+No dia a dia, é só clicar em Acessar.
+
+22
+00:01:32,467 --> 00:01:38,975
+O Hub abre o WebApp do cliente e, com o Preenchimento automático ligado, já fica de olho na tela de login.
+
+23
+00:01:39,922 --> 00:01:44,172
+Confirme o programa inicial e o ambiente, e clique em OK.
+
+24
+00:01:45,122 --> 00:01:49,470
+Na tela de login, o Hub digita o usuário e a senha para você.
+
+25
+00:01:49,470 --> 00:01:51,822
+É só conferir e clicar em Entrar.
+
+26
+00:01:52,935 --> 00:01:54,907
+E se o agente estiver desligado?
+
+27
+00:01:54,907 --> 00:02:02,055
+Quando o WebApp chama o agente, o roteador do Hub recebe a chamada e liga sozinho a versão cadastrada naquela porta.
+
+28
+00:02:02,867 --> 00:02:07,427
+Cada chamada fica no Histórico como ROTA, com a porta e a versão que o Hub abriu.
+
+29
+00:02:08,228 --> 00:02:09,782
+O roteador vem ligado.
+
+30
+00:02:09,782 --> 00:02:14,728
+Ele fica em Diagnóstico, onde dá para conferir a situação ou desligar.
+
+31
+00:02:15,539 --> 00:02:20,432
+Alguns WebApps usam uma porta fixa, que não dá para trocar. Sem problema:
+
+32
+00:02:20,432 --> 00:02:22,845
+cadastre os clientes na mesma porta.
+
+33
+00:02:22,845 --> 00:02:26,799
+O Hub marca como Compartilhada e deixa só um ativo por vez.
+
+34
+00:02:27,608 --> 00:02:29,980
+Para trocar de cliente, ligue o outro.
+
+35
+00:02:29,980 --> 00:02:33,538
+O Hub confirma, desliga o primeiro e deixa ele Em espera.
+
+36
+00:02:34,345 --> 00:02:40,786
+Tornar padrão copia uma versão para a pasta web-agent, a que atende a porta padrão 21021.
+
+37
+00:02:40,786 --> 00:02:44,405
+Use para os WebApps que não têm porta configurada.
+
+38
+00:02:45,209 --> 00:02:46,721
+E o atualizador da TOTVS?
+
+39
+00:02:46,721 --> 00:02:51,861
+Quando o WebApp de um cliente pede uma versão nova, o instalador cai na pasta padrão.
+
+40
+00:02:51,861 --> 00:02:58,029
+O Hub percebe, devolve o padrão e aplica a atualização só no ambiente daquele cliente, na mesma porta.
+
+41
+00:02:58,838 --> 00:03:00,198
+Ficou com dúvida?
+
+42
+00:03:00,198 --> 00:03:04,598
+O manual completo está no botão Manual, ou na tecla F1.
+
+43
+00:03:05,405 --> 00:03:06,304
+WebAgent Hub:
+
+44
+00:03:06,304 --> 00:03:09,485
+um ambiente por cliente, cada um na sua porta.
+
