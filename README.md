@@ -8,9 +8,9 @@ O WebAgent Hub guarda cada versão numa pasta própria, cada uma na sua porta, e
 
 ## Veja funcionando
 
-[![Passo a passo do WebAgent Hub (3 min)](docs/capa-video.png)](docs/WebAgentHub-Passo-a-Passo.mp4)
+[![Passo a passo do WebAgent Hub (3 min)](docs/capa-video.png)](docs/WebAgentHub-Passo-a-Passo.mp4?raw=true)
 
-Vídeo narrado de 3 minutos: baixar o Web Agent no WebApp, cadastrar o cliente no Hub, configurar a porta no WebApp, Acessar com login automático, roteador, porta compartilhada, tornar padrão e atualizador da TOTVS. Clique na imagem para assistir ([legenda .srt](docs/WebAgentHub-Passo-a-Passo.srt)).
+Vídeo narrado de 3 minutos: baixar o Web Agent no WebApp, cadastrar o cliente no Hub, configurar a porta no WebApp, Acessar com login automático, roteador, porta compartilhada, tornar padrão e atualizador da TOTVS. Clique na imagem para baixar e assistir ([legenda .srt](docs/WebAgentHub-Passo-a-Passo.srt)).
 
 ## Download
 
